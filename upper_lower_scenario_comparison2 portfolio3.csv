@@ -1,0 +1,5 @@
+﻿replan_iter;flex_multiplier;upper_scenario;upper_investment_cost;portfolio_number;portfolio_type;portfolio_z1_annual_million_reais;portfolio_z2_annual_million_reais;selected_ids;scenario;alpha;status;objective;stop_criterion_case;stop_criterion_met;LOFPO_up_mean;LOFPO_down_mean;IRRE_up_rate;IRRE_down_rate;total_cost
+1;2;Maior_Rampa;109,9945609;5;aleatorio;33,9429281;82,92066692;coal_1|gas_1|gas_2|geramar_ajuste_oil|oil_2|oil_4;Maior_Rampa;0;gaplimit;129591957;False;;10%;11%;0,024390244;0;454359,8188
+1;2;Maior_Rampa;109,9945609;5;aleatorio;33,9429281;82,92066692;coal_1|gas_1|gas_2|geramar_ajuste_oil|oil_2|oil_4;Maior_Rampa;0,3;gaplimit;129636659,6;False;;0,108366256;0,050692819;0,048780488;0,024390244;494842,6896
+1;2;Maior_Rampa;109,9945609;5;aleatorio;33,9429281;82,92066692;coal_1|gas_1|gas_2|geramar_ajuste_oil|oil_2|oil_4;P50_Carga;0;gaplimit;67490768,36;False;;0,092058987;0,096234652;0;0;469315,4589
+1;2;Maior_Rampa;109,9945609;5;aleatorio;33,9429281;82,92066692;coal_1|gas_1|gas_2|geramar_ajuste_oil|oil_2|oil_4;P50_Carga;0,3;gaplimit;67577837,87;True;True;0,036596623;0,014776997;0;0;533666,0154

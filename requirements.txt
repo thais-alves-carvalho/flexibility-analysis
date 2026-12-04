@@ -1,0 +1,10 @@
+highspy
+matplotlib
+numpy
+openpyxl
+pandas
+plotly
+pyscipopt
+pyomo
+scipy
+streamlit

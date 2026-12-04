@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments and local configuration
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.pytest_cache/
+.coverage
+*.log
+
+# Local research inputs and generated outputs
+*.csv
+*.xlsx
+*.png
+*.pdf
+*.html
+ultima_execucao_config.json
+Resultados/
+resultados/
+main(2) - Copia.py
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
